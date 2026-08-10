@@ -116,7 +116,9 @@ a:hover{
 <tr>
     <td>
         <button type="submit" value="Simpan">Simpan</button>
+        <button type="button" onclick="window.location.href='logout.php'">Logout</button>
     </td>
+    
 </tr>
 </table>
 </form>
